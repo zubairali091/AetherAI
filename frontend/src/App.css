@@ -501,106 +501,43 @@ footer {
   background: linear-gradient(135deg, #2a3a3a, #1a2a2a);
   border-right: 3px solid #16a085;
 }
-/* ===== Mobile Responsive ===== */
 
-/* Tablet aur mobile ke liye (768px se choti screen) */
+
+/* ===== Mobile Responsive ===== */
 @media (max-width: 768px) {
-  /* Sidebar ko chhota karein */
   .sidebar {
     width: 60px !important;
     padding: 10px 5px !important;
   }
-
-  /* Sidebar ke text chhupayein, sirf icons dikhayein */
   .sidebar h2,
   .sidebar .menu-label,
   .sidebar .nav-item span,
   .sidebar .profile div {
     display: none !important;
   }
-
   .sidebar .nav-item {
     justify-content: center !important;
     padding: 10px 0 !important;
     font-size: 18px !important;
   }
-
-  .sidebar .brand h2 {
-    font-size: 14px !important;
-  }
-
-  .sidebar .brand-icon {
-    font-size: 20px !important;
-  }
-
-  /* Main content ko poori jagah dein */
   .main-content {
     margin-left: 60px !important;
     padding: 10px !important;
   }
-
-  /* Chat header ko chhota karein */
-  .chat-header h2 {
-    font-size: 16px !important;
-  }
-
-  .chat-header p {
-    font-size: 12px !important;
-  }
-
-  /* Chat messages ko adjust karein */
-  .chat-message {
-    max-width: 90% !important;
-    font-size: 14px !important;
-  }
-
-  /* Chat input area */
-  .chat-input-area textarea {
-    font-size: 14px !important;
-  }
-
-  /* Tools grid ko single column karein */
-  .tools-grid {
-    grid-template-columns: 1fr !important;
-  }
-
-  /* Welcome section */
-  .welcome h1 {
-    font-size: 24px !important;
-  }
-
-  .welcome p {
-    font-size: 14px !important;
-  }
+  .chat-header h2 { font-size: 16px !important; }
+  .chat-header p { font-size: 12px !important; }
+  .chat-message { max-width: 90% !important; font-size: 14px !important; }
+  .chat-input-area textarea { font-size: 14px !important; }
+  .tools-grid { grid-template-columns: 1fr !important; }
+  .welcome h1 { font-size: 24px !important; }
+  .welcome p { font-size: 14px !important; }
 }
 
-/* Bohat choti screen ke liye (480px se choti) */
 @media (max-width: 480px) {
-  .sidebar {
-    width: 50px !important;
-  }
-
-  .main-content {
-    margin-left: 50px !important;
-    padding: 5px !important;
-  }
-
-  .chat-header h2 {
-    font-size: 14px !important;
-  }
-
-  .chat-message {
-    font-size: 13px !important;
-    padding: 8px !important;
-  }
-
-  .chat-input-area textarea {
-    font-size: 13px !important;
-    padding: 8px !important;
-  }
-
-  .chat-input-area button {
-    padding: 8px 12px !important;
-    font-size: 13px !important;
-  }
+  .sidebar { width: 50px !important; }
+  .main-content { margin-left: 50px !important; padding: 5px !important; }
+  .chat-header h2 { font-size: 14px !important; }
+  .chat-message { font-size: 13px !important; padding: 8px !important; }
+  .chat-input-area textarea { font-size: 13px !important; padding: 8px !important; }
+  .chat-input-area button { padding: 8px 12px !important; font-size: 13px !important; }
 }
